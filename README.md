@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-pharmacy-management-software-2
-Pharmacy-Management-Software by Rehman Khalilullah
+# Pharmacy-Management-Software
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/pharmacy-management-software-2/
